@@ -1,1 +1,3 @@
-Welcome to the DigitalAllies_ wiki!
+# **WELCOME TO THE DIGITAL ALLIES WIKI**
+
+***
